@@ -367,7 +367,7 @@ SMB         10.0.19.123     445    DC01             krbtgt:502:xxxxxxxxxxxxxxxxx
 
 ## Compromising `athena.t0` (Password Reuse)
 
-After reading [zephyr’s writeup]([https://www.zephyrph.site/#/writeups/martiniad](https://www.zephyrph.site/#/writeups/martiniad)), I realized I overlooked the `athena.t0` account.
+After reading [zephyr’s writeup](https://www.zephyrph.site/#/writeups/martiniad), I realized I overlooked the `athena.t0` account.
 
 The `athena.t0` is sharing the same password with `athena_svc`!
 
