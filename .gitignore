@@ -8,6 +8,11 @@ Gemfile.lock
 .jekyll-metadata
 _site
 
+# GitHub Pages skips Jekyll when this file is in the published root.
+# The deploy workflow writes it into _site. Keeping it here would publish
+# the unbuilt source, including the raw index.html front matter.
+.nojekyll
+
 # RubyGems
 *.gem
 
