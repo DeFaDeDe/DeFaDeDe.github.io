@@ -1,5 +1,5 @@
 ---
-title: "HackSmater - Orion Corp (Easy)"
+title: "HackSmarter - Orion Corp (Easy)"
 date: 2026-12-21 22:33:13 +0800
 categories: [Security Labs, Hack Smarter]
 tags: [Active Directory, Windows]
